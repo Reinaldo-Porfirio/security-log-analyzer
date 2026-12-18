@@ -1,5 +1,5 @@
 # Usa uma imagem oficial do Python
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 # Define diretório de trabalho dentro do container
 WORKDIR /app
