@@ -1,5 +1,6 @@
 from collections import Counter
 
+
 def detect_bruteforce(ips, threshold=3):
     
     counter = Counter(ips)

@@ -1,18 +1,19 @@
 import os
-from dotenv import load_dotenv
-from analyzer.parser import parse_log
-from analyzer.detector import detect_bruteforce
-from analyzer.report import generate_csv_report
 
+from dotenv import load_dotenv
 from rich.console import Console
 from rich.table import Table
+
+from analyzer.detector import detect_bruteforce
+from analyzer.parser import parse_log
+from analyzer.report import generate_csv_report
 
 load_dotenv()
 
 console = Console()
 
 log_file = os.getenv("LOG_FILE", "logs/auth.log")
-threshold = int(os.getenv("BRUTEFORCE_THRESHOLD", 3))
+threshold = int(os.getenv("BRUTEFORCE_THRESHOLD", "3"))
 ips = parse_log(log_file)
 suspects = detect_bruteforce(ips, threshold)
 

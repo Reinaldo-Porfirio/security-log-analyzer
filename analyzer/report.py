@@ -2,6 +2,7 @@ import csv
 import os
 from datetime import datetime
 
+
 def generate_csv_report(suspects, output_dir="reports"):
     """
     Gera um relatório CSV com IPs suspeitos.
