@@ -1,5 +1,6 @@
 from analyzer.detector import detect_bruteforce
 
+
 def test_detect_bruteforce_flags_correct_ips():
     
     """Testa se IPs com tentativas acima do limite são detectados."""

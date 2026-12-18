@@ -1,0 +1,4 @@
+# Tools used only in development and CI (not installed in the Docker image).
+# Pinned so every run uses the same versions; Dependabot proposes upgrades.
+pytest==9.2.0
+ruff==0.17.8

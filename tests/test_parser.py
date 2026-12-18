@@ -1,5 +1,6 @@
 from analyzer.parser import parse_log
 
+
 def test_parse_log_counts_ips_correctly(tmp_path):
     
     """testar se o parser conta corretamente as tentativas por IP."""
